@@ -2,7 +2,7 @@
 Week 1 learning and project documentation for Bharatiya Antariksh Hackathon.
 ISRO Bharatiya Antariksh Hackathon
 
-Student Name: Ranjith Kumar P
+Student Name: Meiyazhagan D
 
 Reporting Period: Week 1
 
@@ -35,6 +35,9 @@ GitHub repository and initial project documentation are being prepared.
 
 6. Evidence
 
-Screenshots and learning records will be added as activities are completed.
+## Initial Learning Notes
 
-Note: This repository is for college learning and documentation. It does not indicate official participation or selection in the ISRO hackathon.
+- I explored the purpose of the Bharatiya Antariksh Hackathon.
+- I learned that space technology can support areas such as agriculture, environment monitoring, and disaster management.
+- I need to review the problem statement assigned by my college before selecting a specific project approach.
+- Further research and documentation will be completed after confirming the problem statement.
